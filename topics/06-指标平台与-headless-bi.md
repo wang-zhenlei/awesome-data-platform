@@ -4,89 +4,89 @@
 
 | ⭐ Stars | 仓库 | 最近更新 | 中文简介 |
 |--------:|------|----------|----------|
-| 143,135 | [garrytan/gstack](https://github.com/garrytan/gstack) | 2026-12-01 | Ship 智能体-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. |
-| 111,952 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 2026-12-01 | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. |
-| 75,755 | [apache/superset](https://github.com/apache/superset) | 2026-12-01 | Apache Superset is a 数据 Visualization and 数据 Exploration 平台 |
-| 75,546 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 2026-12-01 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered 多-market stock analysis system with 多-source market 数据, 实时-时 news, decision 仪表盘, automated notifications, and cost-free scheduled runs. |
-| 50,716 | [metabase/metabase](https://github.com/metabase/metabase) | 2026-12-01 | The easy-to-use open source 商业 智能 and Embedded 分析 工具 that lets everyone work with 数据 :bar_chart: |
-| 45,724 | [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 2026-12-01 | AdminLTE - Free admin 仪表盘 template based on Bootstrap 5 |
-| 42,159 | [tabler/tabler](https://github.com/tabler/tabler) | 2026-12-01 | Free and open source admin 仪表盘 UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL. |
-| 40,500 | [umami-software/umami](https://github.com/umami-software/umami) | 2026-12-01 | Umami is a 隐私-first 网页 and product 分析 平台. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud. |
-| 38,437 | [glanceapp/glance](https://github.com/glanceapp/glance) | 2026-12-01 | A self-hosted 仪表盘 that puts all your feeds in one place |
-| 33,891 | [gethomepage/homepage](https://github.com/gethomepage/homepage) | 2026-12-01 | A highly customizable homepage (or startpage / application 仪表盘) with Docker and service API integrations. |
-| 28,916 | [getredash/redash](https://github.com/getredash/redash) | 2026-12-01 | Make Your Company 数据 Driven. Connect to any 数据 source, easily visualize, 仪表盘 and share your 数据. |
-| 27,114 | [lissy93/dashy](https://github.com/lissy93/dashy) | 2026-12-01 | 🚀 A self-hostable personal 仪表盘 built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more! |
-| 25,659 | [akveo/ngx-admin](https://github.com/akveo/ngx-admin) | 2026-11-30 | Customizable admin 仪表盘 template based on Angular 10+ |
-| 24,758 | [dataease/dataease](https://github.com/dataease/dataease) | 2026-12-01 | 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. |
-| 24,531 | [knadh/listmonk](https://github.com/knadh/listmonk) | 2026-12-01 | High 性能, self-hosted, newsletter and mailing list manager with a modern 仪表盘. Single binary app. |
-| 21,581 | [ColorlibHQ/gentelella](https://github.com/ColorlibHQ/gentelella) | 2026-12-01 | Free admin 仪表盘 template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery. |
-| 17,159 | [wtfutil/wtf](https://github.com/wtfutil/wtf) | 2026-11-30 | The personal information 仪表盘 for your terminal |
-| 17,041 | [satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin) | 2026-12-01 | Admin 仪表盘 UI built with Shadcn and Vite. |
-| 13,947 | [FormidableLabs/webpack-dashboard](https://github.com/FormidableLabs/webpack-dashboard) | 2026-11-28 | A CLI 仪表盘 for webpack dev 服务器 |
-| 13,591 | [gizak/termui](https://github.com/gizak/termui) | 2026-11-28 | Golang terminal 仪表盘 |
-| 12,607 | [d2-projects/d2-admin](https://github.com/d2-projects/d2-admin) | 2026-12-01 | An elegant 仪表盘 |
-| 12,369 | [illacloud/illa-builder](https://github.com/illacloud/illa-builder) | 2026-11-30 | Low-code 平台 allows you to 构建 商业 apps, enables you to quickly create internal tools such as 仪表盘, crud app, admin panel, crm, cms, etc. Supports PostgreSQL, MySQL, Supabase, GraphQL, MongoDB, MSSQL, Rest API, Hugging Face, Redis, etc. Automa |
-| 12,274 | [coreui/coreui-free-bootstrap-admin-template](https://github.com/coreui/coreui-free-bootstrap-admin-template) | 2026-11-30 | Free Bootstrap Admin & 仪表盘 Template Built for AI-Assisted Development |
-| 11,459 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 2026-12-01 | Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned |
+| 143,247 | [garrytan/gstack](https://github.com/garrytan/gstack) | 2026-12-02 | Ship 智能体-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. |
+| 111,972 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 2026-12-02 | TypeScript is a superset of JavaScript that compiles to clean JavaScript output. |
+| 75,770 | [apache/superset](https://github.com/apache/superset) | 2026-12-02 | Apache Superset is a 数据 Visualization and 数据 Exploration 平台 |
+| 75,703 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 2026-12-02 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered 多-market stock analysis system with 多-source market 数据, 实时-时 news, decision 仪表盘, automated notifications, and cost-free scheduled runs. |
+| 50,765 | [metabase/metabase](https://github.com/metabase/metabase) | 2026-12-02 | The easy-to-use open source 商业 智能 and Embedded 分析 工具 that lets everyone work with 数据 :bar_chart: |
+| 45,725 | [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 2026-12-02 | AdminLTE - Free admin 仪表盘 template based on Bootstrap 5 |
+| 42,173 | [tabler/tabler](https://github.com/tabler/tabler) | 2026-12-02 | Free and open source admin 仪表盘 UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL. |
+| 40,535 | [umami-software/umami](https://github.com/umami-software/umami) | 2026-12-02 | Umami is a 隐私-first 网页 and product 分析 平台. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud. |
+| 38,462 | [glanceapp/glance](https://github.com/glanceapp/glance) | 2026-12-02 | A self-hosted 仪表盘 that puts all your feeds in one place |
+| 33,915 | [gethomepage/homepage](https://github.com/gethomepage/homepage) | 2026-12-02 | A highly customizable homepage (or startpage / application 仪表盘) with Docker and service API integrations. |
+| 28,919 | [getredash/redash](https://github.com/getredash/redash) | 2026-12-02 | Make Your Company 数据 Driven. Connect to any 数据 source, easily visualize, 仪表盘 and share your 数据. |
+| 27,128 | [lissy93/dashy](https://github.com/lissy93/dashy) | 2026-12-02 | 🚀 A self-hostable personal 仪表盘 built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more! |
+| 25,660 | [akveo/ngx-admin](https://github.com/akveo/ngx-admin) | 2026-12-02 | Customizable admin 仪表盘 template based on Angular 10+ |
+| 24,762 | [dataease/dataease](https://github.com/dataease/dataease) | 2026-12-02 | 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. |
+| 24,537 | [knadh/listmonk](https://github.com/knadh/listmonk) | 2026-12-02 | High 性能, self-hosted, newsletter and mailing list manager with a modern 仪表盘. Single binary app. |
+| 21,584 | [ColorlibHQ/gentelella](https://github.com/ColorlibHQ/gentelella) | 2026-12-02 | Free admin 仪表盘 template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery. |
+| 17,160 | [wtfutil/wtf](https://github.com/wtfutil/wtf) | 2026-12-02 | The personal information 仪表盘 for your terminal |
+| 17,057 | [satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin) | 2026-12-02 | Admin 仪表盘 UI built with Shadcn and Vite. |
+| 13,945 | [FormidableLabs/webpack-dashboard](https://github.com/FormidableLabs/webpack-dashboard) | 2026-12-02 | A CLI 仪表盘 for webpack dev 服务器 |
+| 13,593 | [gizak/termui](https://github.com/gizak/termui) | 2026-12-02 | Golang terminal 仪表盘 |
+| 12,608 | [d2-projects/d2-admin](https://github.com/d2-projects/d2-admin) | 2026-12-02 | An elegant 仪表盘 |
+| 12,371 | [illacloud/illa-builder](https://github.com/illacloud/illa-builder) | 2026-12-02 | Low-code 平台 allows you to 构建 商业 apps, enables you to quickly create internal tools such as 仪表盘, crud app, admin panel, crm, cms, etc. Supports PostgreSQL, MySQL, Supabase, GraphQL, MongoDB, MSSQL, Rest API, Hugging Face, Redis, etc. Automa |
+| 12,276 | [coreui/coreui-free-bootstrap-admin-template](https://github.com/coreui/coreui-free-bootstrap-admin-template) | 2026-12-02 | Free Bootstrap Admin & 仪表盘 Template Built for AI-Assisted Development |
+| 11,492 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 2026-12-02 | Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned |
 | 9,089 | [didi/cube-ui](https://github.com/didi/cube-ui) | 2026-11-22 | :large_orange_diamond: A fantastic mobile ui lib implement by Vue |
-| 7,728 | [veloren/veloren](https://github.com/veloren/veloren) | 2026-11-30 | [mirror of https://gitlab.com/veloren/veloren] An open world, open source voxel RPG inspired by Dwarf Fortress and Cube World. This repository is a mirror. Please submit all PRs and issues on our GitLab page. |
-| 7,341 | [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) | 2026-11-30 | OpenPanel is an 开源 网页 and product 分析 平台, an 开源 alternative to Mixpanel with optional self-hosting. |
-| 7,156 | [evidence-dev/evidence](https://github.com/evidence-dev/evidence) | 2026-12-01 | 商业 智能 as code: 构建 快速, interactive 数据 visualizations in SQL and markdown |
+| 7,730 | [veloren/veloren](https://github.com/veloren/veloren) | 2026-12-01 | [mirror of https://gitlab.com/veloren/veloren] An open world, open source voxel RPG inspired by Dwarf Fortress and Cube World. This repository is a mirror. Please submit all PRs and issues on our GitLab page. |
+| 7,345 | [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) | 2026-12-02 | OpenPanel is an 开源 网页 and product 分析 平台, an 开源 alternative to Mixpanel with optional self-hosting. |
+| 7,163 | [evidence-dev/evidence](https://github.com/evidence-dev/evidence) | 2026-12-02 | 商业 智能 as code: 构建 快速, interactive 数据 visualizations in SQL and markdown |
 | 6,079 | [ledger/ledger](https://github.com/ledger/ledger) | 2026-11-29 | Double-entry accounting system with a command-line 报表 界面 |
-| 5,590 | [allure-framework/allure2](https://github.com/allure-framework/allure2) | 2026-12-01 | Allure Report is a flexible, 轻量 多-语言 测试 报表 工具. It provides clear graphical reports and allows everyone involved in the development process to extract the maximum of information from the everyday testing process |
-| 5,287 | [ravionhq/superjson](https://github.com/ravionhq/superjson) | 2026-11-26 | Safely serialize JavaScript expressions to a superset of JSON, which includes Dates, BigInts, and more. |
-| 5,237 | [console-rs/indicatif](https://github.com/console-rs/indicatif) | 2026-11-28 | A command line progress 报表 库 for Rust |
-| 4,910 | [m3db/m3](https://github.com/m3db/m3) | 2026-11-28 | M3 monorepo - 分布式 TSDB, Aggregator and 查询 引擎, Prometheus Sidecar, Graphite Compatible, Metrics 平台 |
-| 4,807 | [ankane/blazer](https://github.com/ankane/blazer) | 2026-11-30 | 商业 智能 made 简单 |
-| 4,695 | [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) | 2026-11-30 | CISO 助手 is a one-stop-shop GRC 平台 for Risk Management, AppSec, 合规 & Audit, TPRM, BIA, 隐私, and 报表. It supports 200+ global frameworks with automatic control mapping, including ISO 27001, NIST CSF, SOC 2, CIS, PCI DSS, NIS2, DORA |
+| 5,594 | [allure-framework/allure2](https://github.com/allure-framework/allure2) | 2026-12-02 | Allure Report is a flexible, 轻量 多-语言 测试 报表 工具. It provides clear graphical reports and allows everyone involved in the development process to extract the maximum of information from the everyday testing process |
+| 5,287 | [ravionhq/superjson](https://github.com/ravionhq/superjson) | 2026-12-02 | Safely serialize JavaScript expressions to a superset of JSON, which includes Dates, BigInts, and more. |
+| 5,236 | [console-rs/indicatif](https://github.com/console-rs/indicatif) | 2026-12-02 | A command line progress 报表 库 for Rust |
+| 4,909 | [m3db/m3](https://github.com/m3db/m3) | 2026-12-02 | M3 monorepo - 分布式 TSDB, Aggregator and 查询 引擎, Prometheus Sidecar, Graphite Compatible, Metrics 平台 |
+| 4,808 | [ankane/blazer](https://github.com/ankane/blazer) | 2026-12-01 | 商业 智能 made 简单 |
+| 4,701 | [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) | 2026-12-02 | CISO 助手 is a one-stop-shop GRC 平台 for Risk Management, AppSec, 合规 & Audit, TPRM, BIA, 隐私, and 报表. It supports 200+ global frameworks with automatic control mapping, including ISO 27001, NIST CSF, SOC 2, CIS, PCI DSS, NIS2, DORA |
 | 4,660 | [nunomaduro/collision](https://github.com/nunomaduro/collision) | 2026-11-26 | 💥 Collision is a beautiful error 报表 工具 for command-line applications |
 | 3,864 | [square/cube](https://github.com/square/cube) | 2026-11-24 | Cube: A system for 时 series visualization. |
-| 3,806 | [didi/xiaoju-survey](https://github.com/didi/xiaoju-survey) | 2026-11-28 | XIAOJUSURVEY is an enterprises form builder and 分析 平台 that allows users to create questionnaires, exams, polls, quizzes, and analyze 数据 online. |
-| 3,783 | [1186258278/OpenClawChineseTranslation](https://github.com/1186258278/OpenClawChineseTranslation) | 2026-12-01 | 🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 \| Claude/ChatGPT LLM 接入 \| WhatsApp/Telegram/Discord 多平台 \| 每小时自动同步 \| CLI + 仪表盘 全中文 \| 全流程搭建教程，以及排错指南！ |
-| 3,579 | [mw00/project-maya](https://github.com/mw00/project-maya) | 2026-12-01 | 运行 GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA and AMD, one 仪表盘, OpenAI- and Anthropic-compatibl |
-| 3,120 | [corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser) | 2026-12-01 | Remove AI features, telemetry 数据 报表, sponsored content, product integrations, and other annoyances from 网页 browsers. |
+| 3,806 | [didi/xiaoju-survey](https://github.com/didi/xiaoju-survey) | 2026-12-01 | XIAOJUSURVEY is an enterprises form builder and 分析 平台 that allows users to create questionnaires, exams, polls, quizzes, and analyze 数据 online. |
+| 3,782 | [1186258278/OpenClawChineseTranslation](https://github.com/1186258278/OpenClawChineseTranslation) | 2026-12-02 | 🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 \| Claude/ChatGPT LLM 接入 \| WhatsApp/Telegram/Discord 多平台 \| 每小时自动同步 \| CLI + 仪表盘 全中文 \| 全流程搭建教程，以及排错指南！ |
+| 3,608 | [mw00/project-maya](https://github.com/mw00/project-maya) | 2026-12-02 | 运行 GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA and AMD, one 仪表盘, OpenAI- and Anthropic-compatibl |
+| 3,123 | [corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser) | 2026-12-01 | Remove AI features, telemetry 数据 报表, sponsored content, product integrations, and other annoyances from 网页 browsers. |
 | 3,099 | [TuiQiao/CBoard](https://github.com/TuiQiao/CBoard) | 2026-12-01 | An easy to use, self-service open BI 报表 and BI 仪表盘 平台. |
-| 3,019 | [rilldata/rill](https://github.com/rilldata/rill) | 2026-11-30 | The fastest 商业 智能 工具 for humans and agents. |
+| 3,020 | [rilldata/rill](https://github.com/rilldata/rill) | 2026-12-02 | The fastest 商业 智能 工具 for humans and agents. |
 | 2,933 | [chdb-io/chdb](https://github.com/chdb-io/chdb) | 2026-11-28 | chDB is an in-process OLAP SQL 引擎 🚀 powered by ClickHouse |
-| 2,926 | [yahoo/serialize-javascript](https://github.com/yahoo/serialize-javascript) | 2026-11-28 | Serialize JavaScript to a superset of JSON that includes regular expressions and functions. |
+| 2,927 | [yahoo/serialize-javascript](https://github.com/yahoo/serialize-javascript) | 2026-12-02 | Serialize JavaScript to a superset of JSON that includes regular expressions and functions. |
 | 2,729 | [oakes/vim_cubed](https://github.com/oakes/vim_cubed) | 2026-11-17 | Vim rendered on a cube for no reason |
-| 2,488 | [zouxiaohang/TinySTL](https://github.com/zouxiaohang/TinySTL) | 2026-11-19 | TinySTL is a subset of STL(cut some containers and algorithms) and also a superset of STL(add some other containers and algorithms) |
+| 2,488 | [zouxiaohang/TinySTL](https://github.com/zouxiaohang/TinySTL) | 2026-12-01 | TinySTL is a subset of STL(cut some containers and algorithms) and also a superset of STL(add some other containers and algorithms) |
 | 2,467 | [ice-cube-ruby/ice_cube](https://github.com/ice-cube-ruby/ice_cube) | 2026-11-23 | Ruby Date Recurrence 库 - Allows easy creation of recurrence rules and 快速 querying |
 | 2,338 | [thenaturalist/awesome-business-intelligence](https://github.com/thenaturalist/awesome-business-intelligence) | 2026-11-30 | Actively curated list of awesome BI tools. PRs welcome! |
-| 2,179 | [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 2026-12-01 | 上下文 & usage 仪表盘 for Google Antigravity 2.x. Monitor 实时-时 上下文 windows, 模型 quotas, 生成 speed, desktop & CLI token history, and estimated API costs—with per-模型 上下文 limits. Google Antigravity 2.x 上下文与用量看板，支持模型额度、生成速度、桌面/CLI 用量统计 |
-| 2,057 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2026-11-29 | A puzzle game inspired by functional programming |
+| 2,302 | [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 2026-12-02 | 上下文 & usage 仪表盘 for Google Antigravity 2.x. Monitor 实时-时 上下文 windows, 模型 quotas, 生成 speed, desktop & CLI token history, and estimated API costs—with per-模型 上下文 limits. Google Antigravity 2.x 上下文与用量看板，支持模型额度、生成速度、桌面/CLI 用量统计 |
 | 2,057 | [wcandillon/react-native-redash](https://github.com/wcandillon/react-native-redash) | 2026-11-18 | The React Native Reanimated and Gesture Handler Toolbelt |
-| 2,015 | [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | 2026-12-01 | NVIDIA AI Blueprint for 视频 搜索 and 摘要 (VSS) is a GPU-accelerated reference architecture for building 视频 分析 agents with 实时-时 verified alerts, visual Q&A, and automated 报表. The VSS Blueprint uses 视觉 语言 models (VLM |
-| 1,989 | [DanielXMoore/Civet](https://github.com/DanielXMoore/Civet) | 2026-11-30 | A TypeScript superset that favors more types and less typing |
+| 2,056 | [sharkdp/cube-composer](https://github.com/sharkdp/cube-composer) | 2026-12-01 | A puzzle game inspired by functional programming |
+| 2,018 | [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | 2026-12-02 | NVIDIA AI Blueprint for 视频 搜索 and 摘要 (VSS) is a GPU-accelerated reference architecture for building 视频 分析 agents with 实时-时 verified alerts, visual Q&A, and automated 报表. The VSS Blueprint uses 视觉 语言 models (VLM |
+| 1,992 | [DanielXMoore/Civet](https://github.com/DanielXMoore/Civet) | 2026-12-02 | A TypeScript superset that favors more types and less typing |
 | 1,848 | [risinglightdb/risinglight](https://github.com/risinglightdb/risinglight) | 2026-11-23 | An educational OLAP 数据库 system. |
 | 1,782 | [gettalong/kramdown](https://github.com/gettalong/kramdown) | 2026-11-19 | kramdown is a 快速, pure Ruby Markdown superset converter, using a strict syntax definition and supporting several common extensions. |
-| 1,634 | [middlewarehq/middleware](https://github.com/middlewarehq/middleware) | 2026-11-29 | ✨ 开源 DORA metrics 平台 for engineering teams ✨ |
-| 1,625 | [Phantas0s/devdash](https://github.com/Phantas0s/devdash) | 2026-11-22 | :bento: Highly Configurable Terminal 仪表盘 for Developers and Creators |
-| 1,587 | [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) | 2026-12-01 | An 开源, single-operator 商业 command center: 运行 a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a 知识 图) from one live 仪表盘. |
+| 1,635 | [middlewarehq/middleware](https://github.com/middlewarehq/middleware) | 2026-12-02 | ✨ 开源 DORA metrics 平台 for engineering teams ✨ |
+| 1,626 | [Phantas0s/devdash](https://github.com/Phantas0s/devdash) | 2026-12-01 | :bento: Highly Configurable Terminal 仪表盘 for Developers and Creators |
+| 1,606 | [Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) | 2026-12-02 | An 开源, single-operator 商业 command center: 运行 a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a 知识 图) from one live 仪表盘. |
 | 1,475 | [DataBrewery/cubes](https://github.com/DataBrewery/cubes) | 2026-11-19 | [Archived] Light-weight Python OLAP 框架 for 多-dimensional 数据 analysis |
-| 1,449 | [wx-chevalier/Database-Notes](https://github.com/wx-chevalier/Database-Notes) | 2026-11-30 | 📚深入浅出数据库存储：数据库理论、关系型数据库、文档型数据库、键值型数据库、New SQL、搜索引擎、数据仓库与 OLAP、大数据与数据中台 |
+| 1,449 | [wx-chevalier/Database-Notes](https://github.com/wx-chevalier/Database-Notes) | 2026-12-02 | 📚深入浅出数据库存储：数据库理论、关系型数据库、文档型数据库、键值型数据库、New SQL、搜索引擎、数据仓库与 OLAP、大数据与数据中台 |
 | 1,412 | [apache/rocketmq-dashboard](https://github.com/apache/rocketmq-dashboard) | 2026-11-26 | The state-of-the-art 仪表盘 of Apache RoccketMQ provides excellent 监控 capability. Various graphs and statistics of events, 性能 and system information of clients and application is evidently made available to the user. |
-| 1,355 | [ColinLeung-NiloCat/UnityURPUnlitScreenSpaceDecalShader](https://github.com/ColinLeung-NiloCat/UnityURPUnlitScreenSpaceDecalShader) | 2026-11-21 | Unity unlit screen space decal shader for URP. Just create a new material using this shader, then assign it to a new unity cube GameObject = DONE, now you have unlit decal working in URP |
-| 1,353 | [Roblox/cube](https://github.com/Roblox/cube) | 2026-11-30 | Roblox Foundation 模型 for 3D 智能 |
+| 1,356 | [ColinLeung-NiloCat/UnityURPUnlitScreenSpaceDecalShader](https://github.com/ColinLeung-NiloCat/UnityURPUnlitScreenSpaceDecalShader) | 2026-12-02 | Unity unlit screen space decal shader for URP. Just create a new material using this shader, then assign it to a new unity cube GameObject = DONE, now you have unlit decal working in URP |
+| 1,355 | [Roblox/cube](https://github.com/Roblox/cube) | 2026-12-02 | Roblox Foundation 模型 for 3D 智能 |
 | 1,343 | [PlumHound/PlumHound](https://github.com/PlumHound/PlumHound) | 2026-11-29 | Bloodhound 报表 for Blue and Purple Teams |
 | 1,336 | [Codecademy/EventHub](https://github.com/Codecademy/EventHub) | 2026-11-19 | An open source 事件 分析 平台 |
 | 1,286 | [mining/mining](https://github.com/mining/mining) | 2026-11-19 | 商业 智能 (BI) in Python, OLAP |
 | 1,237 | [opensemanticsearch/open-semantic-search](https://github.com/opensemanticsearch/open-semantic-search) | 2026-11-26 | Open Source research 工具 to 搜索, browse, analyze and explore large 文档 collections by 语义 搜索 引擎 and Open Source 文本 Mining & 文本 分析 平台 (Integrates ETL for 文档 处理, OCR for images & PDF, named entity recognition |
-| 1,226 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | 2026-12-01 | 🚀 A 实时-时 监控 仪表盘 for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, 智能体 activity, 工具 usage, and subagent 编排, providing live 分析, a Kanban status boar |
+| 1,229 | [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) | 2026-12-02 | 🚀 A 实时-时 监控 仪表盘 for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, 智能体 activity, 工具 usage, and subagent 编排, providing live 分析, a Kanban status boar |
 | 1,221 | [uber-archive/AthenaX](https://github.com/uber-archive/AthenaX) | 2026-11-19 | SQL-based streaming 分析 平台 at scale |
 | 1,178 | [pentaho/mondrian](https://github.com/pentaho/mondrian) | 2026-11-28 | Mondrian is an Online Analytical 处理 (OLAP) 服务器 that enables 商业 users to analyze large quantities of 数据 in 实时-时. |
 | 1,171 | [itsharryle/LED_CUBE](https://github.com/itsharryle/LED_CUBE) | 2026-11-18 | 8x8x8 LED cube powered by an arduino |
 | 1,170 | [liaohuqiu/cube-sdk](https://github.com/liaohuqiu/cube-sdk) | 2026-11-19 | A light package for Android development, it handles loading 图像 and network request. |
-| 1,074 | [willem-pennings/balancing-cube](https://github.com/willem-pennings/balancing-cube) | 2026-11-20 | A cube that balances itself in a corner or edge using reaction wheels |
-| 1,017 | [dillionverma/llm.report](https://github.com/dillionverma/llm.report) | 2026-11-28 | 📊 llm.report is an 开源 logging and 分析 平台 for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts. |
+| 1,075 | [willem-pennings/balancing-cube](https://github.com/willem-pennings/balancing-cube) | 2026-12-01 | A cube that balances itself in a corner or edge using reaction wheels |
+| 1,018 | [dillionverma/llm.report](https://github.com/dillionverma/llm.report) | 2026-12-01 | 📊 llm.report is an 开源 logging and 分析 平台 for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts. |
 | 1,002 | [liaohuqiu/android-cube-app](https://github.com/liaohuqiu/android-cube-app) | 2026-11-19 | 暂无简介 |
 | 993 | [amancevice/docker-superset](https://github.com/amancevice/docker-superset) | 2026-11-19 | Docker 图像 for Airbnb's Superset |
 | 766 | [allegro/turnilo](https://github.com/allegro/turnilo) | 2026-11-29 | 商业 智能, 数据 exploration and visualization 网页 application for Druid, formerly known as Swiv and Pivot |
+| 701 | [Clearailhc/clearai-dsh](https://github.com/Clearailhc/clearai-dsh) | 2026-12-02 | ClearAI：以本体为纲的原生 DSH 插件 —— 经证据核验的研究长成可浏览的领域本体。 · ClearAI: an 本体-first DSH 智能体 preset — evidence-checked research that grows into a domain 本体. |
 | 700 | [PlutoLang/Pluto](https://github.com/PlutoLang/Pluto) | 2026-11-28 | A superset of Lua 5.5 with a focus on general-purpose programming. |
-| 700 | [Clearailhc/clearai-dsh](https://github.com/Clearailhc/clearai-dsh) | 2026-11-30 | ClearAI：以本体为纲的原生 DSH 插件 —— 经证据核验的研究长成可浏览的领域本体。 · ClearAI: an 本体-first DSH 智能体 preset — evidence-checked research that grows into a domain 本体. |
 | 679 | [andreypopp/reactify](https://github.com/andreypopp/reactify) | 2026-11-19 | [DEPRECATED] Browserify 转换 for JSX (superset of JavaScript used in React 库 by Facebook) |
 | 627 | [gouline/dbt-metabase](https://github.com/gouline/dbt-metabase) | 2026-11-28 | dbt + Metabase 集成 |
-| 611 | [anombyte93/prd-taskmaster](https://github.com/anombyte93/prd-taskmaster) | 2026-11-30 | Zero-config goal-to-tasks 引擎 for Claude Code (the Atlas 引擎). Graded PRD 校验, dependency-ordered task 图, evidence-gated execution. |
+| 612 | [anombyte93/prd-taskmaster](https://github.com/anombyte93/prd-taskmaster) | 2026-12-01 | Zero-config goal-to-tasks 引擎 for Claude Code (the Atlas 引擎). Graded PRD 校验, dependency-ordered task 图, evidence-gated execution. |
 | 592 | [binafy/laravel-user-monitoring](https://github.com/binafy/laravel-user-monitoring) | 2026-11-19 | Laravel User 监控 is a package that tracks user activities like logins, page visits, and 模型 interactions in Laravel apps. It provides a detailed 仪表盘 with insights such as IP address, browser info, and user behavior |
 | 585 | [MD-SEC/MDPOCS](https://github.com/MD-SEC/MDPOCS) | 2026-11-17 | 猫蛋儿安全团队编写的poc能报就能打。企业微信、海康、Metabase、Openfire、泛微OA...... |
 | 576 | [metabase/toucan](https://github.com/metabase/toucan) | 2026-12-01 | A classy high-level Clojure 库 for defining application models and retrieving them from a DB |
@@ -98,28 +98,28 @@
 | 386 | [hubblestack/hubble](https://github.com/hubblestack/hubble) | 2026-11-28 | Hubble is a modular, 开源 安全 合规 框架. The project provides on-demand 剖析-based auditing, 实时-时 安全 事件 notifications, alerting, and 报表. |
 | 357 | [ldez/cubejs](https://github.com/ldez/cubejs) | 2026-11-30 | cube.js -- JavaScript 库 for modeling and solving the 3x3x3 Rubik's Cube |
 | 352 | [apache-superset/superset-ui](https://github.com/apache-superset/superset-ui) | 2026-11-19 | Apache Superset UI packages |
+| 352 | [webgpu-tools/wesl-spec](https://github.com/webgpu-tools/wesl-spec) | 2026-12-01 | A portable and modular superset of WGSL |
 | 351 | [minusxai/minusx-metabase](https://github.com/minusxai/minusx-metabase) | 2026-11-28 | MinusX is an AI 数据 Analyst that you can add to your Metabase. It helps you ask 商业 questions to your dashboards and dig deeper through followups. |
-| 351 | [webgpu-tools/wesl-spec](https://github.com/webgpu-tools/wesl-spec) | 2026-11-23 | A portable and modular superset of WGSL |
 | 350 | [getredash/setup](https://github.com/getredash/setup) | 2026-11-19 | Setup scripts for Redash Cloud Images |
 | 329 | [metriql/metriql](https://github.com/metriql/metriql) | 2026-11-28 | The metrics layer for your 数据. Join us at https://metriql.com/slack |
 | 322 | [kakakakakku/redash-hands-on](https://github.com/kakakakakku/redash-hands-on) | 2026-09-26 | Redash study materials for beginners |
-| 318 | [YOLOW92/pagesift](https://github.com/YOLOW92/pagesift) | 2026-12-01 | 本地-first 网页 & 文档 ingestion 引擎 in Rust — HTTP/browser 捕获, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable 数据 graphs, and evidence-grounded AI 上下文. |
+| 320 | [YOLOW92/pagesift](https://github.com/YOLOW92/pagesift) | 2026-12-02 | 本地-first 网页 & 文档 ingestion 引擎 in Rust — HTTP/browser 捕获, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable 数据 graphs, and evidence-grounded AI 上下文. |
 | 292 | [Blade67/GATE](https://github.com/Blade67/GATE) | 2026-11-26 | A Godot 引擎 GDScript superset. |
 | 291 | [ManuCutillas/ngx-responsive](https://github.com/ManuCutillas/ngx-responsive) | 2026-10-12 | Superset of RESPONSIVE DIRECTIVES to show or hide items according to the size of the device screen and another features in Angular 9 |
-| 270 | [ris-tlp/audiophile-e2e-pipeline](https://github.com/ris-tlp/audiophile-e2e-pipeline) | 2026-09-06 | 流水线 that extracts 数据 from Crinacle's Headphone and InEarMonitor databases and finalizes 数据 for a Metabase 仪表盘. The 仪表盘 is then used to support a purchasing decision of which Headphone / IEM to get. |
+| 271 | [ris-tlp/audiophile-e2e-pipeline](https://github.com/ris-tlp/audiophile-e2e-pipeline) | 2026-12-02 | 流水线 that extracts 数据 from Crinacle's Headphone and InEarMonitor databases and finalizes 数据 for a Metabase 仪表盘. The 仪表盘 is then used to support a purchasing decision of which Headphone / IEM to get. |
 | 270 | [WeBankFinTech/Visualis](https://github.com/WeBankFinTech/Visualis) | 2026-11-13 | Visualis is a BI 工具 for 数据 visualization. It provides financial-grade 数据 visualization capabilities on the basis of 数据 安全 and permissions, based on the open source project Davinci contributed by CreditEase. |
 | 240 | [tc39/ecmarkup](https://github.com/tc39/ecmarkup) | 2026-11-26 | An HTML superset/Markdown subset source format for ECMAScript and related specifications |
 | 229 | [fivetran/dbt_ad_reporting](https://github.com/fivetran/dbt_ad_reporting) | 2026-11-25 | Fivetran's ad 报表 dbt package.  Combine your Facebook, Google, Pinterest, LinkedIn, Twitter, Snapchat, Microsoft, TikTok, Reddit, Amazon, and Apple 搜索 advertising metrics using this package. |
 | 220 | [dacort/metabase-athena-driver](https://github.com/dacort/metabase-athena-driver) | 2026-09-21 | An Amazon Athena driver for Metabase 0.32 and later |
 | 212 | [rokucommunity/brighterscript](https://github.com/rokucommunity/brighterscript) | 2026-11-22 | A superset of Roku's BrightScript 语言 |
-| 197 | [Markenson/csv-metabase-driver](https://github.com/Markenson/csv-metabase-driver) | 2026-10-05 | A CSV metabase driver |
+| 198 | [Markenson/csv-metabase-driver](https://github.com/Markenson/csv-metabase-driver) | 2026-12-01 | A CSV metabase driver |
 | 187 | [ArcadeData/arcadeanalytics](https://github.com/ArcadeData/arcadeanalytics) | 2025-04-09 | Arcade 分析 is the first Open Source 图 分析 平台. Connect your 图 数据库 (Neo4j, OrientDB, Amazon Neptune, Microsoft CosmosDB, etc) and RDBMS (Oracle, MySQL, Postgres, Microsoft SQLServer, MariaDB) to create 强大 dashboards. |
 | 174 | [getredash/contrib-helm-chart](https://github.com/getredash/contrib-helm-chart) | 2026-10-25 | Community maintained Redash Helm Chart |
 | 167 | [DataJunction/dj](https://github.com/DataJunction/dj) | 2026-11-11 | A metrics 平台. |
 | 159 | [vvaezian/metabase_api_python](https://github.com/vvaezian/metabase_api_python) | 2026-11-20 | A python wrapper for Metabase API |
-| 151 | [NingyuSUN/bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator) | 2026-11-28 | Evidence 校验 and policy 引擎 for AI-assisted biological curation |
+| 151 | [NingyuSUN/bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator) | 2026-12-02 | Evidence 校验 and policy 引擎 for AI-assisted biological curation |
 | 150 | [getredash/redash-toolbelt](https://github.com/getredash/redash-toolbelt) | 2026-06-19 | API 客户端 and utilities to manage a Redash instance |
-| 145 | [sidequery/sqlctx](https://github.com/sidequery/sqlctx) | 2026-11-26 | The universal metrics layer. Compatible with 15+ formats: Cube, MetricFlow, LookML, Omni, BSL, LDM, Cortex, Malloy, OSI, SML, TML, Hex, Rill, Superset |
+| 146 | [sidequery/sqlctx](https://github.com/sidequery/sqlctx) | 2026-12-02 | The universal metrics layer. Compatible with 15+ formats: Cube, MetricFlow, LookML, Omni, BSL, LDM, Cortex, Malloy, OSI, SML, TML, Hex, Rill, Superset |
 | 145 | [Aaron-Bird/rubiks-cube](https://github.com/Aaron-Bird/rubiks-cube) | 2026-09-05 | A 3D Rubik's Cube game by Three.js and TypeScript. |
 | 143 | [elevate/elevate.metabase.tools](https://github.com/elevate/elevate.metabase.tools) | 2026-10-29 | Tools for managing Metabase |
 | 133 | [ftupas/dbt-spotify-analytics](https://github.com/ftupas/dbt-spotify-analytics) | 2026-11-22 | Containerized end-to-end 分析 of Spotify 数据 using Python, dbt, Postgres, and Metabase |
