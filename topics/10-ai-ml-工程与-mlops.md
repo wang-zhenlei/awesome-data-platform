@@ -1,37 +1,37 @@
 # 🤖 AI/ML 工程与 MLOps
 
-> 共 **171** 个项目，按 star 降序。[← 返回首页](../README.md)
+> 共 **172** 个项目，按 star 降序。[← 返回首页](../README.md)
 
 | ⭐ Stars | 仓库 | 最近更新 | 中文简介 |
 |--------:|------|----------|----------|
-| 29,134 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 2026-12-08 | The open source AI engineering 平台 for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize 生产-质量 AI applications while controlling costs and managing access to models and 数据. |
-| 17,943 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 2026-12-08 | FreeToken brings datacenter-scale 模型 服务 to your desktop. 运行 massive models locally, 快速 and efficiently. |
-| 16,032 | [treeverse/dvc](https://github.com/treeverse/dvc) | 2026-12-08 | 🦉 数据 Versioning and ML Experiments |
-| 15,988 | [kubeflow/kubeflow](https://github.com/kubeflow/kubeflow) | 2026-12-07 | The Cloud Native AI 平台 |
-| 15,641 | [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | 2026-12-08 | Free MLOps course from DataTalks.Club. Register here 👇🏼 to get notified about the next cohort |
-| 14,306 | [visenger/awesome-mlops](https://github.com/visenger/awesome-mlops) | 2026-12-07 | A curated list of references for MLOps |
-| 12,623 | [bentoml/OpenLLM](https://github.com/bentoml/OpenLLM) | 2026-12-07 | 运行 any 开源 LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. |
-| 10,386 | [Netflix/metaflow](https://github.com/Netflix/metaflow) | 2026-12-07 | 构建, Manage and 部署 AI/ML Systems |
+| 29,153 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 2026-12-09 | The open source AI engineering 平台 for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize 生产-质量 AI applications while controlling costs and managing access to models and 数据. |
+| 17,953 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 2026-12-09 | FreeToken brings datacenter-scale 模型 服务 to your desktop. 运行 massive models locally, 快速 and efficiently. |
+| 16,035 | [treeverse/dvc](https://github.com/treeverse/dvc) | 2026-12-08 | 🦉 数据 Versioning and ML Experiments |
+| 15,987 | [kubeflow/kubeflow](https://github.com/kubeflow/kubeflow) | 2026-12-08 | The Cloud Native AI 平台 |
+| 15,642 | [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | 2026-12-08 | Free MLOps course from DataTalks.Club. Register here 👇🏼 to get notified about the next cohort |
+| 14,305 | [visenger/awesome-mlops](https://github.com/visenger/awesome-mlops) | 2026-12-08 | A curated list of references for MLOps |
+| 12,625 | [bentoml/OpenLLM](https://github.com/bentoml/OpenLLM) | 2026-12-09 | 运行 any 开源 LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. |
+| 10,387 | [Netflix/metaflow](https://github.com/Netflix/metaflow) | 2026-12-09 | 构建, Manage and 部署 AI/ML Systems |
 | 9,906 | [Tiiny-AI/PowerInfer](https://github.com/Tiiny-AI/PowerInfer) | 2026-12-07 | High-speed Large 语言 模型 服务 for 本地 部署 |
-| 8,970 | [bentoml/BentoML](https://github.com/bentoml/BentoML) | 2026-12-08 | The easiest way to serve AI apps and models - 构建 模型 推理 APIs, Job queues, LLM apps, 多-模型 pipelines, and more! |
-| 8,919 | [graviraja/MLOps-Basics](https://github.com/graviraja/MLOps-Basics) | 2026-12-05 | 暂无简介 |
-| 7,381 | [feast-dev/feast](https://github.com/feast-dev/feast) | 2026-12-08 | The Open Source 特征 存储 for AI/ML |
+| 8,972 | [bentoml/BentoML](https://github.com/bentoml/BentoML) | 2026-12-09 | The easiest way to serve AI apps and models - 构建 模型 推理 APIs, Job queues, LLM apps, 多-模型 pipelines, and more! |
+| 8,920 | [graviraja/MLOps-Basics](https://github.com/graviraja/MLOps-Basics) | 2026-12-08 | 暂无简介 |
+| 7,382 | [feast-dev/feast](https://github.com/feast-dev/feast) | 2026-12-08 | The Open Source 特征 存储 for AI/ML |
 | 6,969 | [clearml/clearml](https://github.com/clearml/clearml) | 2026-12-07 | ClearML - Auto-Magical CI/CD to streamline your AI workload. 实验 Management, 数据 Management, 流水线, 编排, Scheduling & 服务 in one MLOps/LLMOps solution |
-| 6,302 | [kserve/kserve](https://github.com/kserve/kserve) | 2026-12-07 | Standardized 分布式 Generative and Predictive AI 推理 平台 for 可扩展, 多-框架 部署 on Kubernetes |
-| 5,739 | [nyblnet/bento](https://github.com/nyblnet/bento) | 2026-12-08 | Bento, the office suite that fits in a file |
-| 5,660 | [zenml-io/zenml](https://github.com/zenml-io/zenml) | 2026-12-08 | ZenML 🙏: One AI 平台 from Pipelines to Agents. https://zenml.io. |
+| 6,309 | [kserve/kserve](https://github.com/kserve/kserve) | 2026-12-09 | Standardized 分布式 Generative and Predictive AI 推理 平台 for 可扩展, 多-框架 部署 on Kubernetes |
+| 5,744 | [nyblnet/bento](https://github.com/nyblnet/bento) | 2026-12-09 | Bento, the office suite that fits in a file |
+| 5,663 | [zenml-io/zenml](https://github.com/zenml-io/zenml) | 2026-12-08 | ZenML 🙏: One AI 平台 from Pipelines to Agents. https://zenml.io. |
 | 4,788 | [SeldonIO/seldon-core](https://github.com/SeldonIO/seldon-core) | 2026-12-04 | An MLOps 框架 to package, 部署, monitor and manage thousands of 生产 machine learning models |
 | 4,467 | [chef/bento](https://github.com/chef/bento) | 2026-12-06 | Packer templates for building minimal Vagrant baseboxes for multiple platforms |
-| 4,317 | [metafizzy/packery](https://github.com/metafizzy/packery) | 2026-12-07 | :bento: Gapless, draggable grid layouts |
+| 4,316 | [metafizzy/packery](https://github.com/metafizzy/packery) | 2026-12-08 | :bento: Gapless, draggable grid layouts |
 | 4,280 | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 2026-12-06 | Machine Learning Pipelines for Kubeflow |
 | 4,069 | [FedML-AI/FedML](https://github.com/FedML-AI/FedML) | 2026-12-07 | FEDML - The unified and 可扩展 ML 库 for large-scale 分布式 training, 模型 服务, and federated learning. FEDML Launch, a cross-cloud scheduler, further enables running any AI jobs on any GPU cloud or on-premise cluster. Built on this 库, T |
 | 3,436 | [data-science-on-aws/data-science-on-aws](https://github.com/data-science-on-aws/data-science-on-aws) | 2026-12-06 | AI and Machine Learning with Kubeflow, Amazon EKS, and SageMaker |
 | 3,417 | [GokuMohandas/mlops-course](https://github.com/GokuMohandas/mlops-course) | 2026-12-06 | Learn how to design, develop, 部署 and iterate on 生产-grade ML applications. |
 | 3,354 | [shankarpandala/lazypredict](https://github.com/shankarpandala/lazypredict) | 2026-12-07 | Python AutoML 工具集 for benchmarking 分类, regression, and 时-series forecasting models, with GPU acceleration, MLflow 追踪, and automated preprocessing. |
 | 3,245 | [determined-ai/determined](https://github.com/determined-ai/determined) | 2026-12-08 | Determined is an 开源 machine learning 平台 that simplifies 分布式 training, hyperparameter tuning, 实验 追踪, and resource management. Works with PyTorch and TensorFlow. |
-| 3,161 | [open-mmlab/mmdeploy](https://github.com/open-mmlab/mmdeploy) | 2026-12-05 | OpenMMLab 模型 部署 框架 |
+| 3,162 | [open-mmlab/mmdeploy](https://github.com/open-mmlab/mmdeploy) | 2026-12-08 | OpenMMLab 模型 部署 框架 |
 | 2,463 | [KnpLabs/Gaufrette](https://github.com/KnpLabs/Gaufrette) | 2026-11-30 | PHP 库 that provides a filesystem abstraction layer − will be a feast for your files! |
-| 2,302 | [kubeflow/trainer](https://github.com/kubeflow/trainer) | 2026-12-08 | 分布式 AI 模型 Training and LLM 微调 on Kubernetes |
+| 2,303 | [kubeflow/trainer](https://github.com/kubeflow/trainer) | 2026-12-08 | 分布式 AI 模型 Training and LLM 微调 on Kubernetes |
 | 2,203 | [migueravila/bento](https://github.com/migueravila/bento) | 2026-12-07 | The minimalist, elegant and hackable startpage. |
 | 2,038 | [deepsweet/hocs](https://github.com/deepsweet/hocs) | 2026-11-25 | :bento: Higher-Order Components for React |
 | 1,988 | [featureform/featureform](https://github.com/featureform/featureform) | 2026-12-05 | The Virtual 特征 存储. Turn your existing 数据 infrastructure into a 特征 存储. |
@@ -86,6 +86,7 @@
 | 304 | [Yelp/bento](https://github.com/Yelp/bento) | 2026-12-05 | DEPRECATED - A delicious 框架 for building modularized Android user interfaces, by Yelp. |
 | 299 | [junegunn/myvim](https://github.com/junegunn/myvim) | 2026-11-21 | :bento: Script to create a portable bundle of Vim environment |
 | 298 | [mlflow/mlflow-example](https://github.com/mlflow/mlflow-example) | 2026-12-03 | An example MLflow project |
+| 296 | [lhz56/bento](https://github.com/lhz56/bento) | 2026-12-09 | Ask anything, get a lesson you can 运行. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have. |
 | 289 | [Azure/kubeflow-labs](https://github.com/Azure/kubeflow-labs) | 2026-02-03 | 👩‍🔬 训练 and Serve TensorFlow Models at Scale with Kubernetes and Kubeflow on Azure |
 | 263 | [Toumash/mlflow-docker](https://github.com/Toumash/mlflow-docker) | 2026-10-19 | Ready to 运行 docker-compose configuration for ML Flow with Mysql and Minio S3 |
 | 251 | [aimhubio/aimlflow](https://github.com/aimhubio/aimlflow) | 2026-10-12 | aim-mlflow 集成 |
@@ -94,9 +95,8 @@
 | 242 | [dmatrix/mlflow-workshop-part-1](https://github.com/dmatrix/mlflow-workshop-part-1) | 2026-03-07 | Partly lecture and partly a hands-on tutorial and workshop, this is a three part series on how to get started with MLflow. In this three part series, we will cover MLflow 追踪, Projects, Models, and 模型 注册表. |
 | 241 | [manuelgilm/mlflow_for_ml_dev](https://github.com/manuelgilm/mlflow_for_ml_dev) | 2026-10-09 | Repository with code examples of mlflow |
 | 239 | [jacopotagliabue/recs-at-resonable-scale](https://github.com/jacopotagliabue/recs-at-resonable-scale) | 2026-12-07 | Recommendations at "Reasonable Scale": joining dataOps with recSys through dbt, Merlin and Metaflow |
-| 232 | [terrytangyuan/awesome-kubeflow](https://github.com/terrytangyuan/awesome-kubeflow) | 2026-11-05 | A curated list of awesome projects and resources related to Kubeflow (a CNCF incubating project) |
-| 223 | [lhz56/bento](https://github.com/lhz56/bento) | 2026-12-08 | Ask anything, get a lesson you can 运行. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have. |
-| 219 | [flo-bit/blento](https://github.com/flo-bit/blento) | 2026-12-06 | your bento style website with 数据 hosted on your bluesky PDS, svelte/tailwind |
+| 233 | [terrytangyuan/awesome-kubeflow](https://github.com/terrytangyuan/awesome-kubeflow) | 2026-12-08 | A curated list of awesome projects and resources related to Kubeflow (a CNCF incubating project) |
+| 220 | [flo-bit/blento](https://github.com/flo-bit/blento) | 2026-12-08 | your bento style website with 数据 hosted on your bluesky PDS, svelte/tailwind |
 | 218 | [treeverse/vscode-dvc](https://github.com/treeverse/vscode-dvc) | 2026-12-05 | Machine learning 实验 追踪 and 数据 versioning with DVC extension for VS Code |
 | 215 | [spotify/terraform-gke-kubeflow-cluster](https://github.com/spotify/terraform-gke-kubeflow-cluster) | 2026-10-06 | Terraform module for creating GKE clusters to 运行 Kubeflow |
 | 212 | [intro-to-ml-with-kubeflow/intro-to-ml-with-kubeflow-examples](https://github.com/intro-to-ml-with-kubeflow/intro-to-ml-with-kubeflow-examples) | 2026-11-11 | [WIP] Examples for the Intro to ML with Kubeflow book |
@@ -105,7 +105,7 @@
 | 202 | [kubeflow/community](https://github.com/kubeflow/community) | 2026-11-30 | Information about the Kubeflow community including proposals and 治理 information. |
 | 198 | [flopach/digits-recognizer-kubeflow](https://github.com/flopach/digits-recognizer-kubeflow) | 2026-10-29 | Sample MLOps 工作流: Recognizing Digits with Kubeflow |
 | 195 | [treeverse/dvclive](https://github.com/treeverse/dvclive) | 2026-09-28 | 📈 Log and track ML metrics, parameters, models with Git and/or DVC |
-| 194 | [prsdm/mlops-project](https://github.com/prsdm/mlops-project) | 2026-11-14 | 暂无简介 |
+| 195 | [prsdm/mlops-project](https://github.com/prsdm/mlops-project) | 2026-12-08 | 暂无简介 |
 | 190 | [kubeflow/website](https://github.com/kubeflow/website) | 2026-11-26 | Kubeflow Website |
 | 188 | [zenml-io/zenbytes](https://github.com/zenml-io/zenbytes) | 2026-11-25 | A 简单 guide to MLOps through ZenML and its various integrations. |
 | 171 | [kubeflow/example-seldon](https://github.com/kubeflow/example-seldon) | 2026-09-15 | Example for end-to-end machine learning on Kubernetes using Kubeflow and Seldon Core |
@@ -122,7 +122,7 @@
 | 105 | [feast-dev/feast-workshop](https://github.com/feast-dev/feast-workshop) | 2026-10-10 | A workshop with several modules to help learn Feast, an 开源 特征 存储 |
 | 102 | [DaveAckley/MFM](https://github.com/DaveAckley/MFM) | 2026-07-11 | Movable Feast Machine C++ reference implementation and simulator |
 | 100 | [Coder-World04/Complete-ML-Ops](https://github.com/Coder-World04/Complete-ML-Ops) | 2026-07-12 | This repository contains everything you need to become proficient in MLOps |
-| 98 | [Azure-Samples/azure-databricks-mlops-mlflow](https://github.com/Azure-Samples/azure-databricks-mlops-mlflow) | 2026-11-20 | Azure Databricks MLOps sample for Python based source code using MLflow without using MLflow Project. |
+| 99 | [Azure-Samples/azure-databricks-mlops-mlflow](https://github.com/Azure-Samples/azure-databricks-mlops-mlflow) | 2026-12-08 | Azure Databricks MLOps sample for Python based source code using MLflow without using MLflow Project. |
 | 97 | [clearml/clearml-fractional-gpu](https://github.com/clearml/clearml-fractional-gpu) | 2026-10-05 | ClearML Fractional GPU - 运行 multiple containers on the same GPU with driver level 记忆 limitation ✨ and compute 时-slicing |
 | 94 | [iam-veeramalla/Realtime-MLOps-Project](https://github.com/iam-veeramalla/Realtime-MLOps-Project) | 2026-12-06 | Realtime MLOps Implementation using DVC, Docker, GitHub Actions, Kubernetes, KServe and Argo CD. |
 | 88 | [treeverse/dataset-registry](https://github.com/treeverse/dataset-registry) | 2026-11-04 | Dataset 注册表 DVC project |
@@ -131,19 +131,20 @@
 | 82 | [outerbounds/full-stack-ML-metaflow-tutorial](https://github.com/outerbounds/full-stack-ML-metaflow-tutorial) | 2025-12-04 | It's all in the name |
 | 81 | [kleveross/klever-model-registry](https://github.com/kleveross/klever-model-registry) | 2026-03-14 | Cloud Native Machine Learning 模型 注册表 |
 | 78 | [MarinaWyss/are-you-a-cat](https://github.com/MarinaWyss/are-you-a-cat) | 2026-09-21 | An MLOps Project for the ZenML Month of MLOps Competition |
-| 76 | [feast-dev/feast-aws-credit-scoring-tutorial](https://github.com/feast-dev/feast-aws-credit-scoring-tutorial) | 2026-08-19 | Feast AWS guide using Redshift / Spectrum / DynamoDB to 构建 a credit scoring 模型 |
 | 75 | [zenml-io/zenml-gitflow](https://github.com/zenml-io/zenml-gitflow) | 2026-02-10 | A repository that showcases how you can use ZenML with Git |
+| 75 | [feast-dev/feast-aws-credit-scoring-tutorial](https://github.com/feast-dev/feast-aws-credit-scoring-tutorial) | 2026-12-08 | Feast AWS guide using Redshift / Spectrum / DynamoDB to 构建 a credit scoring 模型 |
 | 73 | [Craigacp/FEAST](https://github.com/Craigacp/FEAST) | 2026-10-10 | A 特征 Selection Toolbox for C/C+, Java, and Matlab/Octave. |
 | 72 | [treebeardtech/kubeflow-bootstrap](https://github.com/treebeardtech/kubeflow-bootstrap) | 2026-11-24 | 🪐 1-click Kubeflow using ArgoCD |
 | 70 | [outerbounds/terraform-aws-metaflow](https://github.com/outerbounds/terraform-aws-metaflow) | 2025-12-22 | 部署 生产-grade Metaflow cloud infrastructure on AWS |
 | 70 | [FeastFramework/framework](https://github.com/FeastFramework/framework) | 2025-07-11 | FEAST 框架 |
 | 68 | [outerbounds/metaflow-tools](https://github.com/outerbounds/metaflow-tools) | 2026-08-23 | Tools and utilities for operating Metaflow in 生产 |
 | 68 | [akiragy/recsys_pipeline](https://github.com/akiragy/recsys_pipeline) | 2026-10-16 | 构建 Recommender System with PyTorch + Redis + Elasticsearch + Feast + Triton + Flask. 向量 Recall, DeepFM Ranking and 网页 Application. |
+| 64 | [Future-Proof-DS/mlops-for-data-scientists](https://github.com/Future-Proof-DS/mlops-for-data-scientists) | 2026-12-09 | Free MLOps course for 数据 scientists. A hands-on mini course in 5 parts, from notebook to 生产: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently. |
 | 63 | [swiss-ai-center/a-guide-to-mlops](https://github.com/swiss-ai-center/a-guide-to-mlops) | 2026-10-25 | A 简单 yet complete guide to MLOps tools and practices - from a conventional way to a modern approach of working with ML projects. |
 | 62 | [GokuMohandas/feature-store](https://github.com/GokuMohandas/feature-store) | 2026-09-07 | Using a 特征 存储 to connect the DataOps and MLOps workflows to enable collaborative teams to develop efficiently. |
 | 61 | [Netflix/metaflow-nflx-extensions](https://github.com/Netflix/metaflow-nflx-extensions) | 2026-11-09 | 暂无简介 |
 | 56 | [Netflix/metaflow-tools](https://github.com/Netflix/metaflow-tools) | 2025-02-27 | :rocket: 部署 tools/scripts for Metaflow! |
-| 55 | [kserve/models-web-app](https://github.com/kserve/models-web-app) | 2026-11-15 | KServe UI |
+| 54 | [kserve/models-web-app](https://github.com/kserve/models-web-app) | 2026-12-08 | KServe UI |
 | 54 | [evidentlyai/community-examples](https://github.com/evidentlyai/community-examples) | 2026-11-23 | Examples of using Evidently to evaluate, 测试 and monitor ML models. |
 | 53 | [Nneji123/Serving-Machine-Learning-Models](https://github.com/Nneji123/Serving-Machine-Learning-Models) | 2026-07-01 | This repository contains instructions, template source code and examples on how to serve/部署 machine learning models using various frameworks and applications such as Docker, Flask, FastAPI, BentoML, Streamlit, MLflow and even code on how to 部署 your mac |
 | 51 | [adriangonz/mlflow-talk](https://github.com/adriangonz/mlflow-talk) | 2026-01-09 | End to End example integrating MLFlow and Seldon Core |
