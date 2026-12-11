@@ -347,5 +347,16 @@
 "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B": "2026-12-10",
 "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B": "2026-12-10",
 "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B": "2026-12-10",
-"https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B": "2026-12-10"
+"https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B": "2026-12-10",
+"https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/": "2026-12-11",
+"https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/": "2026-12-11",
+"https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/": "2026-12-11",
+"https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/": "2026-12-11",
+"https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/": "2026-12-11",
+"https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/": "2026-12-11",
+"https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/": "2026-12-11",
+"https://aws.amazon.com/cn/blogs/china/pagsmile-based-on-amazon-bedrock-agentcore-mcp/": "2026-12-11",
+"https://github.com/aliyun/terraform-provider-alicloud/releases/tag/v2.6.0": "2026-12-11",
+"https://www.ithome.com/1/040/520.htm": "2026-12-11",
+"https://www.ithome.com/1/040/501.htm": "2026-12-11"
 }
