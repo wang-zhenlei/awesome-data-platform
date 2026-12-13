@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/projects-2422+-blue" alt="projects"/> 
+<img src="https://img.shields.io/badge/projects-2423+-blue" alt="projects"/> 
 <img src="https://img.shields.io/badge/themes-10-green" alt="themes"/>
 
 </div>
@@ -11,23 +11,23 @@
 
 > ⚠️ 简介为**字典机翻中文化**参考，以原仓库 README 为准。所有项目版权归原作者所有。
 
-> 最近刷新：2026-12-12（GitHub Action 自动）
+> 最近刷新：2026-12-13（GitHub Action 自动）
 
 ## 📊 统计
 
 - 主题数：**10**
-- 收录项目：**2422** 条（过滤后）
-- 原始检索 5008 → 质量过滤后 4163 → 归类 2422
-- 未命中主题：1741 条
+- 收录项目：**2423** 条（过滤后）
+- 原始检索 5006 → 质量过滤后 4161 → 归类 2423
+- 未命中主题：1738 条
 
 ## 📑 主题目录
 
 | # | 主题 | 项目数 | 链接 |
 |--:|------|------:|------|
-| 1 | 🦙 本地 LLM 与推理 | 229 | [查看 →](./topics/01-本地-llm-与推理.md) |
+| 1 | 🦙 本地 LLM 与推理 | 230 | [查看 →](./topics/01-本地-llm-与推理.md) |
 | 2 | 🔎 RAG 与向量检索 | 319 | [查看 →](./topics/02-rag-与向量检索.md) |
-| 3 | 🧠 语义层与上下文 / Agent | 398 | [查看 →](./topics/03-语义层与上下文-agent.md) |
-| 4 | ✅ 数据质量与可观测性 | 188 | [查看 →](./topics/04-数据质量与可观测性.md) |
+| 3 | 🧠 语义层与上下文 / Agent | 399 | [查看 →](./topics/03-语义层与上下文-agent.md) |
+| 4 | ✅ 数据质量与可观测性 | 187 | [查看 →](./topics/04-数据质量与可观测性.md) |
 | 5 | 🗄️ 数据中台与数据资产 | 400 | [查看 →](./topics/05-数据中台与数据资产.md) |
 | 6 | 📊 指标平台与 Headless BI | 156 | [查看 →](./topics/06-指标平台与-headless-bi.md) |
 | 7 | 🧬 数据本体与知识图谱 | 221 | [查看 →](./topics/07-数据本体与知识图谱.md) |
