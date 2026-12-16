@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/projects-2427+-blue" alt="projects"/> 
+<img src="https://img.shields.io/badge/projects-2426+-blue" alt="projects"/> 
 <img src="https://img.shields.io/badge/themes-10-green" alt="themes"/>
 
 </div>
@@ -11,14 +11,14 @@
 
 > ⚠️ 简介为**字典机翻中文化**参考，以原仓库 README 为准。所有项目版权归原作者所有。
 
-> 最近刷新：2026-12-15（GitHub Action 自动）
+> 最近刷新：2026-12-16（GitHub Action 自动）
 
 ## 📊 统计
 
 - 主题数：**10**
-- 收录项目：**2427** 条（过滤后）
-- 原始检索 5006 → 质量过滤后 4164 → 归类 2427
-- 未命中主题：1737 条
+- 收录项目：**2426** 条（过滤后）
+- 原始检索 5004 → 质量过滤后 4161 → 归类 2426
+- 未命中主题：1735 条
 
 ## 📑 主题目录
 
@@ -32,7 +32,7 @@
 | 6 | 📊 指标平台与 Headless BI | 156 | [查看 →](./topics/06-指标平台与-headless-bi.md) |
 | 7 | 🧬 数据本体与知识图谱 | 223 | [查看 →](./topics/07-数据本体与知识图谱.md) |
 | 8 | 🔌 数据集成与 ELT/CDC | 150 | [查看 →](./topics/08-数据集成与-elt-cdc.md) |
-| 9 | ⚡ 流处理与实时数据 | 189 | [查看 →](./topics/09-流处理与实时数据.md) |
+| 9 | ⚡ 流处理与实时数据 | 188 | [查看 →](./topics/09-流处理与实时数据.md) |
 | 10 | 🤖 AI/ML 工程与 MLOps | 172 | [查看 →](./topics/10-ai-ml-工程与-mlops.md) |
 | 11 | 📰 厂商AI产品进展（每日动态） | 动态 | [查看 →](./topics/11-vendor-ai/README.md) |
 | 12 | 🧠 AI大模型进展（每日动态） | 动态 | [查看 →](./topics/12-llm-daily/README.md) |
