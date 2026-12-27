@@ -4,40 +4,40 @@
 
 | ⭐ Stars | 仓库 | 最近更新 | 中文简介 |
 |--------:|------|----------|----------|
-| 22,566 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 2026-12-26 | 开源 数据 movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud. |
-| 16,423 | [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) | 2026-12-26 | Replace 'hub' with 'ingest' in any GitHub URL to get a 提示词-friendly extract of a codebase |
-| 13,453 | [debezium/debezium](https://github.com/debezium/debezium) | 2026-12-26 | 变更 数据 捕获 for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues. |
-| 12,010 | [fivetran/great_expectations](https://github.com/fivetran/great_expectations) | 2026-12-26 | Always know what to expect from your 数据. |
-| 9,908 | [apache/seatunnel](https://github.com/apache/seatunnel) | 2026-12-26 | SeaTunnel is a 多模态, high-性能, 分布式, massive 数据 集成 工具. |
+| 22,568 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 2026-12-27 | 开源 数据 movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud. |
+| 16,433 | [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) | 2026-12-27 | Replace 'hub' with 'ingest' in any GitHub URL to get a 提示词-friendly extract of a codebase |
+| 13,454 | [debezium/debezium](https://github.com/debezium/debezium) | 2026-12-27 | 变更 数据 捕获 for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues. |
+| 12,010 | [fivetran/great_expectations](https://github.com/fivetran/great_expectations) | 2026-12-27 | Always know what to expect from your 数据. |
+| 9,913 | [apache/seatunnel](https://github.com/apache/seatunnel) | 2026-12-27 | SeaTunnel is a 多模态, high-性能, 分布式, massive 数据 集成 工具. |
 | 8,431 | [pentaho/pentaho-kettle](https://github.com/pentaho/pentaho-kettle) | 2026-12-25 | Pentaho 数据 集成 ( ETL ) a.k.a Kettle |
-| 8,048 | [turbot/steampipe](https://github.com/turbot/steampipe) | 2026-12-26 | Zero-ETL, infinite possibilities. Live 查询 APIs, code & more with SQL. No DB required. |
-| 7,935 | [adithya-s-k/omniparse](https://github.com/adithya-s-k/omniparse) | 2026-12-25 | Ingest, parse, and optimize any 数据 format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks |
+| 8,049 | [turbot/steampipe](https://github.com/turbot/steampipe) | 2026-12-27 | Zero-ETL, infinite possibilities. Live 查询 APIs, code & more with SQL. No DB required. |
+| 7,936 | [adithya-s-k/omniparse](https://github.com/adithya-s-k/omniparse) | 2026-12-27 | Ingest, parse, and optimize any 数据 format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks |
 | 7,408 | [The-Vibe-Company/megaparse](https://github.com/The-Vibe-Company/megaparse) | 2026-12-26 | File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs. |
 | 6,502 | [apache/flink-cdc](https://github.com/apache/flink-cdc) | 2026-12-24 | Flink CDC is a streaming 数据 集成 工具 |
-| 6,251 | [dlt-hub/dlt](https://github.com/dlt-hub/dlt) | 2026-12-26 | 数据 load 工具 (dlt) is an open source Python 库 that makes 数据 loading easy 🛠️ |
-| 5,747 | [mik3y/usb-serial-for-android](https://github.com/mik3y/usb-serial-for-android) | 2026-12-25 | Android USB host serial driver 库 for CDC, FTDI, Arduino and other devices. |
-| 4,267 | [zendesk/maxwell](https://github.com/zendesk/maxwell) | 2026-12-24 | Maxwell's daemon, a CDC 引擎 for mysql + various streaming services |
+| 6,257 | [dlt-hub/dlt](https://github.com/dlt-hub/dlt) | 2026-12-27 | 数据 load 工具 (dlt) is an open source Python 库 that makes 数据 loading easy 🛠️ |
+| 5,748 | [mik3y/usb-serial-for-android](https://github.com/mik3y/usb-serial-for-android) | 2026-12-27 | Android USB host serial driver 库 for CDC, FTDI, Arduino and other devices. |
+| 4,268 | [zendesk/maxwell](https://github.com/zendesk/maxwell) | 2026-12-27 | Maxwell's daemon, a CDC 引擎 for mysql + various streaming services |
 | 4,098 | [DTStack/chunjun](https://github.com/DTStack/chunjun) | 2026-12-26 | A 数据 集成 框架 |
 | 3,678 | [linkedin/databus](https://github.com/linkedin/databus) | 2026-12-23 | Source-agnostic 分布式 变更 数据 捕获 system |
 | 3,610 | [pawl/awesome-etl](https://github.com/pawl/awesome-etl) | 2026-12-23 | A curated list of awesome ETL frameworks, libraries, and software. |
 | 3,388 | [google/cdc-file-transfer](https://github.com/google/cdc-file-transfer) | 2026-12-12 | Tools for synching and streaming files from Windows to Linux |
 | 3,200 | [ferventdesert/Hawk](https://github.com/ferventdesert/Hawk) | 2026-12-26 | visualized 爬虫 & ETL IDE written with C#/WPF |
-| 3,193 | [ETLCPP/etl](https://github.com/ETLCPP/etl) | 2026-12-26 | Embedded Template 库 |
+| 3,195 | [ETLCPP/etl](https://github.com/ETLCPP/etl) | 2026-12-27 | Embedded Template 库 |
 | 3,126 | [blockchain-etl/ethereum-etl](https://github.com/blockchain-etl/ethereum-etl) | 2026-12-23 | Python scripts for ETL (extract, 转换 and load) jobs for Ethereum blocks, transactions, ERC20 / ERC721 tokens, transfers, receipts, logs, contracts, internal transactions. 数据 is available in Google BigQuery https://goo.gl/oY5BCQ |
 | 2,890 | [airbnb/streamalert](https://github.com/airbnb/streamalert) | 2026-12-25 | StreamAlert is a serverless, realtime 数据 analysis 框架 which empowers you to ingest, analyze, and alert on 数据 from any environment, using datasources and alerting logic you define. |
+| 2,711 | [meltano/meltano](https://github.com/meltano/meltano) | 2026-12-27 | Meltano: the declarative code-first 数据 集成 引擎 that powers your wildest 数据 and ML-powered product ideas. Say goodbye to writing, maintaining, and scaling your own API integrations. |
 | 2,707 | [elixir-broadway/broadway](https://github.com/elixir-broadway/broadway) | 2026-12-25 | Concurrent and 多-stage 数据 ingestion and 数据 处理 with Elixir |
-| 2,706 | [meltano/meltano](https://github.com/meltano/meltano) | 2026-12-26 | Meltano: the declarative code-first 数据 集成 引擎 that powers your wildest 数据 and ML-powered product ideas. Say goodbye to writing, maintaining, and scaling your own API integrations. |
 | 2,361 | [rsyslog/rsyslog](https://github.com/rsyslog/rsyslog) | 2026-12-25 | High-性能 log ingestion and ETL 引擎 |
-| 2,296 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2026-12-26 | Monoscope lets you ingest and explore your logs, traces and metrics. We 存储 these in S3 compatible buckets. 查询 in 自然 语言 via LLMs. |
+| 2,304 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2026-12-27 | Monoscope lets you ingest and explore your logs, traces and metrics. We 存储 these in S3 compatible buckets. 查询 in 自然 语言 via LLMs. |
 | 2,293 | [timeplus-io/proton](https://github.com/timeplus-io/proton) | 2026-12-17 | The fastest unified streaming SQL 引擎 in a single C++ binary.        ⚡ Millisecond latency. 100+ GB/s throughput. Continuously compute stateful 上下文 from streams, logs, metrics, events, and CDC. |
 | 2,272 | [apache/gobblin](https://github.com/apache/gobblin) | 2026-12-13 | A 分布式 数据 集成 框架 that simplifies common aspects of big 数据 集成 such as 数据 ingestion, replication, organization and lifecycle management for both streaming and batch 数据 ecosystems. |
-| 2,243 | [sequinstream/sequin](https://github.com/sequinstream/sequin) | 2026-12-25 | Postgres 变更 数据 捕获 to streams, queues, and 搜索 indexes like Kafka, SQS, Elasticsearch, HTTP endpoints, and more |
-| 2,165 | [Micke-K/IntuneManagement](https://github.com/Micke-K/IntuneManagement) | 2026-12-26 | Copy, export, import, delete, 文档 and compare policies and profiles in Intune and Azure with PowerShell script and WPF UI. Import ADMX files and 注册表 settings with ADMX ingestion. View and edit PowerShell script. |
+| 2,244 | [sequinstream/sequin](https://github.com/sequinstream/sequin) | 2026-12-27 | Postgres 变更 数据 捕获 to streams, queues, and 搜索 indexes like Kafka, SQS, Elasticsearch, HTTP endpoints, and more |
+| 2,165 | [Micke-K/IntuneManagement](https://github.com/Micke-K/IntuneManagement) | 2026-12-27 | Copy, export, import, delete, 文档 and compare policies and profiles in Intune and Azure with PowerShell script and WPF UI. Import ADMX files and 注册表 settings with ADMX ingestion. View and edit PowerShell script. |
 | 2,137 | [async-library/react-async](https://github.com/async-library/react-async) | 2026-12-16 | 🍾 Flexible promise-based React 数据 loader |
 | 2,038 | [jimmc414/onefilellm](https://github.com/jimmc414/onefilellm) | 2026-12-20 | Specify a github or 本地 repo, github pull request,  arXiv or Sci-Hub paper, Youtube transcript or documentation URL on the 网页 and scrape into a 文本 file and clipboard  for easier LLM ingestion |
 | 1,838 | [bruin-data/bruin](https://github.com/bruin-data/bruin) | 2026-12-26 | 构建 数据 pipelines with SQL and Python, ingest 数据 from different sources, add 质量 checks, and 构建 end-to-end flows. |
 | 1,781 | [embulk/embulk](https://github.com/embulk/embulk) | 2026-11-28 | Embulk: Pluggable Bulk 数据 Loader. |
-| 1,695 | [debezium/debezium-examples](https://github.com/debezium/debezium-examples) | 2026-12-21 | Examples for running Debezium (Configuration, Docker Compose files etc.). Please log issues at https://github.com/debezium/dbz/issues. |
+| 1,697 | [debezium/debezium-examples](https://github.com/debezium/debezium-examples) | 2026-12-27 | Examples for running Debezium (Configuration, Docker Compose files etc.). Please log issues at https://github.com/debezium/dbz/issues. |
 | 1,574 | [getdozer/dozer](https://github.com/getdozer/dozer) | 2026-11-28 | Dozer is a 实时-时 数据 movement 工具 that leverages CDC from various sources and moves 数据 into various sinks. |
 | 1,551 | [tilo/smarter_csv](https://github.com/tilo/smarter_csv) | 2026-12-18 | Fastest end-to-end CSV ingestion for Ruby (with C acceleration). SmarterCSV auto-detects formats, applies smart defaults, and returns Rails-ready hashes for seamless use with ActiveRecord, Sidekiq, parallel jobs, and S3 pipelines — even for messy user-uploaded |
 | 1,465 | [superstreamerapp/superstreamer](https://github.com/superstreamerapp/superstreamer) | 2026-12-25 | An open, 可扩展, online streaming setup. All-in-one 工具集 from ingest to adaptive 视频 playback. Built for developers in need of 视频 tooling. |
@@ -68,7 +68,7 @@
 | 171 | [fivetran/benchmark](https://github.com/fivetran/benchmark) | 2026-08-03 | Benchmark 数据 warehouses under Fivetran-like conditions |
 | 156 | [uuhnaut69/saga-pattern-microservices](https://github.com/uuhnaut69/saga-pattern-microservices) | 2026-10-02 | Demo saga pattern, outbox pattern using Spring Boot, Debezium, Kafka, Kafka Connect |
 | 154 | [debezium/debezium-server](https://github.com/debezium/debezium-server) | 2026-12-23 | Debezium 服务器 runtime for standalone execution of Debezium connectors. Please log issues at https://github.com/debezium/dbz/issues. |
-| 149 | [b-jesch/skin.estuary.modv2](https://github.com/b-jesch/skin.estuary.modv2) | 2026-12-08 | A Skin for Matrix/Nexus/Omega |
+| 149 | [b-jesch/skin.estuary.modv2](https://github.com/b-jesch/skin.estuary.modv2) | 2026-12-27 | A Skin for Matrix/Nexus/Omega |
 | 141 | [fivetran/connector_sdk](https://github.com/fivetran/connector_sdk) | 2026-12-23 | 构建 custom connectors on Fivetran's 平台 |
 | 140 | [airbytehq/airbyte-agent-sdk](https://github.com/airbytehq/airbyte-agent-sdk) | 2026-12-20 | 🐙 Drop-in tools that give AI agents reliable, permission-aware access to external systems. |
 | 128 | [dlt-hub/verified-sources](https://github.com/dlt-hub/verified-sources) | 2026-11-21 | Contribute to dlt verified sources 🔥 |
