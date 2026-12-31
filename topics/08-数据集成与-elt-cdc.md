@@ -4,31 +4,31 @@
 
 | ⭐ Stars | 仓库 | 最近更新 | 中文简介 |
 |--------:|------|----------|----------|
-| 22,572 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 2026-12-30 | 开源 数据 movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud. |
-| 16,462 | [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) | 2026-12-30 | Replace 'hub' with 'ingest' in any GitHub URL to get a 提示词-friendly extract of a codebase |
-| 13,462 | [debezium/debezium](https://github.com/debezium/debezium) | 2026-12-30 | 变更 数据 捕获 for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues. |
-| 12,015 | [fivetran/great_expectations](https://github.com/fivetran/great_expectations) | 2026-12-30 | Always know what to expect from your 数据. |
-| 9,930 | [apache/seatunnel](https://github.com/apache/seatunnel) | 2026-12-30 | SeaTunnel is a 多模态, high-性能, 分布式, massive 数据 集成 工具. |
-| 8,429 | [pentaho/pentaho-kettle](https://github.com/pentaho/pentaho-kettle) | 2026-12-28 | Pentaho 数据 集成 ( ETL ) a.k.a Kettle |
-| 8,051 | [turbot/steampipe](https://github.com/turbot/steampipe) | 2026-12-30 | Zero-ETL, infinite possibilities. Live 查询 APIs, code & more with SQL. No DB required. |
-| 7,933 | [adithya-s-k/omniparse](https://github.com/adithya-s-k/omniparse) | 2026-12-30 | Ingest, parse, and optimize any 数据 format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks |
+| 22,573 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 2026-12-31 | 开源 数据 movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud. |
+| 16,468 | [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) | 2026-12-31 | Replace 'hub' with 'ingest' in any GitHub URL to get a 提示词-friendly extract of a codebase |
+| 13,466 | [debezium/debezium](https://github.com/debezium/debezium) | 2026-12-31 | 变更 数据 捕获 for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues. |
+| 12,014 | [fivetran/great_expectations](https://github.com/fivetran/great_expectations) | 2026-12-31 | Always know what to expect from your 数据. |
+| 9,934 | [apache/seatunnel](https://github.com/apache/seatunnel) | 2026-12-31 | SeaTunnel is a 多模态, high-性能, 分布式, massive 数据 集成 工具. |
+| 8,428 | [pentaho/pentaho-kettle](https://github.com/pentaho/pentaho-kettle) | 2026-12-31 | Pentaho 数据 集成 ( ETL ) a.k.a Kettle |
+| 8,052 | [turbot/steampipe](https://github.com/turbot/steampipe) | 2026-12-31 | Zero-ETL, infinite possibilities. Live 查询 APIs, code & more with SQL. No DB required. |
+| 7,932 | [adithya-s-k/omniparse](https://github.com/adithya-s-k/omniparse) | 2026-12-31 | Ingest, parse, and optimize any 数据 format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks |
 | 7,401 | [The-Vibe-Company/megaparse](https://github.com/The-Vibe-Company/megaparse) | 2026-12-30 | File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs. |
-| 6,504 | [apache/flink-cdc](https://github.com/apache/flink-cdc) | 2026-12-30 | Flink CDC is a streaming 数据 集成 工具 |
-| 6,265 | [dlt-hub/dlt](https://github.com/dlt-hub/dlt) | 2026-12-30 | 数据 load 工具 (dlt) is an open source Python 库 that makes 数据 loading easy 🛠️ |
-| 5,749 | [mik3y/usb-serial-for-android](https://github.com/mik3y/usb-serial-for-android) | 2026-12-28 | Android USB host serial driver 库 for CDC, FTDI, Arduino and other devices. |
+| 6,505 | [apache/flink-cdc](https://github.com/apache/flink-cdc) | 2026-12-31 | Flink CDC is a streaming 数据 集成 工具 |
+| 6,263 | [dlt-hub/dlt](https://github.com/dlt-hub/dlt) | 2026-12-31 | 数据 load 工具 (dlt) is an open source Python 库 that makes 数据 loading easy 🛠️ |
+| 5,750 | [mik3y/usb-serial-for-android](https://github.com/mik3y/usb-serial-for-android) | 2026-12-31 | Android USB host serial driver 库 for CDC, FTDI, Arduino and other devices. |
 | 4,268 | [zendesk/maxwell](https://github.com/zendesk/maxwell) | 2026-12-27 | Maxwell's daemon, a CDC 引擎 for mysql + various streaming services |
 | 4,098 | [DTStack/chunjun](https://github.com/DTStack/chunjun) | 2026-12-29 | A 数据 集成 框架 |
 | 3,679 | [linkedin/databus](https://github.com/linkedin/databus) | 2026-12-28 | Source-agnostic 分布式 变更 数据 捕获 system |
-| 3,621 | [pawl/awesome-etl](https://github.com/pawl/awesome-etl) | 2026-12-30 | A curated list of awesome ETL frameworks, libraries, and software. |
+| 3,624 | [pawl/awesome-etl](https://github.com/pawl/awesome-etl) | 2026-12-31 | A curated list of awesome ETL frameworks, libraries, and software. |
 | 3,388 | [google/cdc-file-transfer](https://github.com/google/cdc-file-transfer) | 2026-12-12 | Tools for synching and streaming files from Windows to Linux |
 | 3,201 | [ETLCPP/etl](https://github.com/ETLCPP/etl) | 2026-12-30 | Embedded Template 库 |
-| 3,199 | [ferventdesert/Hawk](https://github.com/ferventdesert/Hawk) | 2026-12-29 | visualized 爬虫 & ETL IDE written with C#/WPF |
+| 3,200 | [ferventdesert/Hawk](https://github.com/ferventdesert/Hawk) | 2026-12-31 | visualized 爬虫 & ETL IDE written with C#/WPF |
 | 3,126 | [blockchain-etl/ethereum-etl](https://github.com/blockchain-etl/ethereum-etl) | 2026-12-23 | Python scripts for ETL (extract, 转换 and load) jobs for Ethereum blocks, transactions, ERC20 / ERC721 tokens, transfers, receipts, logs, contracts, internal transactions. 数据 is available in Google BigQuery https://goo.gl/oY5BCQ |
 | 2,889 | [airbnb/streamalert](https://github.com/airbnb/streamalert) | 2026-12-28 | StreamAlert is a serverless, realtime 数据 analysis 框架 which empowers you to ingest, analyze, and alert on 数据 from any environment, using datasources and alerting logic you define. |
-| 2,712 | [meltano/meltano](https://github.com/meltano/meltano) | 2026-12-30 | Meltano: the declarative code-first 数据 集成 引擎 that powers your wildest 数据 and ML-powered product ideas. Say goodbye to writing, maintaining, and scaling your own API integrations. |
-| 2,707 | [elixir-broadway/broadway](https://github.com/elixir-broadway/broadway) | 2026-12-25 | Concurrent and 多-stage 数据 ingestion and 数据 处理 with Elixir |
-| 2,362 | [rsyslog/rsyslog](https://github.com/rsyslog/rsyslog) | 2026-12-29 | High-性能 log ingestion and ETL 引擎 |
-| 2,320 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2026-12-30 | Monoscope lets you ingest and explore your logs, traces and metrics. We 存储 these in S3 compatible buckets. 查询 in 自然 语言 via LLMs. |
+| 2,713 | [meltano/meltano](https://github.com/meltano/meltano) | 2026-12-31 | Meltano: the declarative code-first 数据 集成 引擎 that powers your wildest 数据 and ML-powered product ideas. Say goodbye to writing, maintaining, and scaling your own API integrations. |
+| 2,704 | [elixir-broadway/broadway](https://github.com/elixir-broadway/broadway) | 2026-12-31 | Concurrent and 多-stage 数据 ingestion and 数据 处理 with Elixir |
+| 2,362 | [rsyslog/rsyslog](https://github.com/rsyslog/rsyslog) | 2026-12-31 | High-性能 log ingestion and ETL 引擎 |
+| 2,326 | [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 2026-12-31 | Monoscope lets you ingest and explore your logs, traces and metrics. We 存储 these in S3 compatible buckets. 查询 in 自然 语言 via LLMs. |
 | 2,294 | [timeplus-io/proton](https://github.com/timeplus-io/proton) | 2026-12-28 | The fastest unified streaming SQL 引擎 in a single C++ binary.        ⚡ Millisecond latency. 100+ GB/s throughput. Continuously compute stateful 上下文 from streams, logs, metrics, events, and CDC. |
 | 2,272 | [apache/gobblin](https://github.com/apache/gobblin) | 2026-12-29 | A 分布式 数据 集成 框架 that simplifies common aspects of big 数据 集成 such as 数据 ingestion, replication, organization and lifecycle management for both streaming and batch 数据 ecosystems. |
 | 2,244 | [sequinstream/sequin](https://github.com/sequinstream/sequin) | 2026-12-29 | Postgres 变更 数据 捕获 to streams, queues, and 搜索 indexes like Kafka, SQS, Elasticsearch, HTTP endpoints, and more |
@@ -41,7 +41,7 @@
 | 1,573 | [getdozer/dozer](https://github.com/getdozer/dozer) | 2026-12-28 | Dozer is a 实时-时 数据 movement 工具 that leverages CDC from various sources and moves 数据 into various sinks. |
 | 1,551 | [tilo/smarter_csv](https://github.com/tilo/smarter_csv) | 2026-12-18 | Fastest end-to-end CSV ingestion for Ruby (with C acceleration). SmarterCSV auto-detects formats, applies smart defaults, and returns Rails-ready hashes for seamless use with ActiveRecord, Sidekiq, parallel jobs, and S3 pipelines — even for messy user-uploaded |
 | 1,464 | [superstreamerapp/superstreamer](https://github.com/superstreamerapp/superstreamer) | 2026-12-28 | An open, 可扩展, online streaming setup. All-in-one 工具集 from ingest to adaptive 视频 playback. Built for developers in need of 视频 tooling. |
-| 1,462 | [wgzhao/Addax](https://github.com/wgzhao/Addax) | 2026-12-30 | Actively maintained successor to Alibaba DataX — a 快速, versatile, 开源 ETL 工具 for 30+ RDBMS and NoSQL 数据 sources. 一个快速、通用的开源 ETL 数据采集工具，支持 30+ 关系型与非关系型数据源 |
+| 1,463 | [wgzhao/Addax](https://github.com/wgzhao/Addax) | 2026-12-31 | Actively maintained successor to Alibaba DataX — a 快速, versatile, 开源 ETL 工具 for 30+ RDBMS and NoSQL 数据 sources. 一个快速、通用的开源 ETL 数据采集工具，支持 30+ 关系型与非关系型数据源 |
 | 1,438 | [compose/transporter](https://github.com/compose/transporter) | 2026-12-25 | Sync 数据 between persistence engines, like ETL only not stodgy |
 | 1,358 | [StarlightSearch/EmbedAnything](https://github.com/StarlightSearch/EmbedAnything) | 2026-12-28 | Highly Performant, Modular, 记忆 Safe and 生产-ready 推理, Ingestion and 索引 built in Rust 🦀 |
 | 1,003 | [danielealbano/cachegrand](https://github.com/danielealbano/cachegrand) | 2026-12-16 | cachegrand - a modern 数据 ingestion, 处理 and 服务 平台 built for today's hardware |
